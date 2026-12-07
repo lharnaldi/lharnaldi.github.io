@@ -1,1 +1,208 @@
-Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luis Horacio Arnaldi</title>
+  <meta name="description" content="Instrumentation scientist: real-time digital signal processing for quantum sensors and cryogenic detectors.">
+  <link rel="alternate" hreflang="es" href="es/index.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#about">About</a>
+  <a href="#qick">QICK</a>
+  <a href="#projects">Projects</a>
+  <a href="#publications">Publications</a>
+  <a href="#thesis">PhD thesis</a>
+  <a href="#talks">Talks</a>
+  <a href="#career">Career</a>
+  <a class="lang" href="es/index.html" hreflang="es">Español</a>
+</div></nav>
+
+<header><div class="wrap">
+  <img src="photo.jpg" alt="Luis Horacio Arnaldi" width="480" height="480">
+  <div>
+    <h1>Luis Horacio Arnaldi</h1>
+    <p class="role">Principal Engineer, Fermi National Accelerator Laboratory (Fermilab)<br>
+    PhD in Engineering Sciences, Instituto Balseiro</p>
+    <ul class="links">
+      <li><a href="https://scholar.google.com/citations?user=H30KtegAAAAJ">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0002-2370-4014">ORCID</a></li>
+      <li><a href="https://github.com/lharnaldi">GitHub</a></li>
+    </ul>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>About</h2>
+  <p>I am an instrumentation scientist working on real-time digital signal processing for the readout
+  and control of quantum sensors and cryogenic detectors. Over more than 15 years I have done research at
+  Fermilab, the National Atomic Energy Commission of Argentina (CNEA) and CNRS/Université Paris Cité.</p>
+  <ul>
+    <li><strong>Quantum information science</strong> (2022–present): signal processing for qubit control and readout in QICK.</li>
+    <li><strong>High-energy astroparticle physics</strong> (2010–2023): electronics for the Pierre Auger Observatory and data acquisition for the Latin American Giant Observatory (LAGO).</li>
+    <li><strong>Space astrophysics</strong> (2023–2025): front-end ASICs of the X-IFU instrument for ESA's ATHENA X-ray observatory.</li>
+    <li><strong>Cosmology and cryogenic detectors</strong> (2014–2025): readout of superconducting detectors (MKIDs, TES) for QUBIC and CMB-S4.</li>
+  </ul>
+</section>
+
+<section id="qick">
+  <h2>QICK</h2>
+  <p>The <a href="https://github.com/openquantumhardware/qick">Quantum Instrumentation Control Kit</a> is an
+  open-source, RFSoC-based system that generates and reads out the microwave signals used to control qubits
+  and quantum sensors. My work on it includes:</p>
+  <ul>
+    <li>The firmware blocks that average and decimate the acquired samples in the readout, introduced in the
+    <a href="https://doi.org/10.1063/5.0076249">founding QICK paper</a>.</li>
+    <li>Lead author of the <a href="https://arxiv.org/abs/2610.03609">QICK Box</a> paper, a modular RF front-end for quantum control and readout.</li>
+    <li>Co-author and co-developer of <a href="https://arxiv.org/abs/2603.18977">XCOM</a>, the full-mesh network that synchronizes QICK boards.</li>
+    <li>Design and verification of QICK firmware: processor peripherals, signal generators, readouts, time tagger, multi-board links.</li>
+    <li>User training and documentation, including the
+    <a href="https://openquantumhardware.github.io/QCE2026/">IEEE Quantum Week 2026 hands-on tutorial</a>.</li>
+  </ul>
+  <p class="note">Documentation: <a href="https://docs.qick.dev/">docs.qick.dev</a></p>
+</section>
+
+<section id="projects">
+  <h2>Other projects</h2>
+  <div class="card">
+    <h3>Latin American Giant Observatory (LAGO)</h3>
+    <p>Data-acquisition system and its SoC-based successor on the RedPitaya platform. I led the Electronics
+    working group (2015–2023) and trained groups across Latin America and in Spain.</p>
+  </div>
+  <div class="card">
+    <h3>ATHENA X-IFU (ESA)</h3>
+    <p>Characterization of the AwaXe front-end ASICs of the warm front-end electronics: transfer function,
+    crosstalk, noise, and test campaigns of the demonstrator models with CNES and SRON.</p>
+  </div>
+  <div class="card">
+    <h3>CMB-S4 and QUBIC</h3>
+    <p>Cryogenic readout electronics for cosmic microwave background instruments.</p>
+  </div>
+  <div class="card">
+    <h3>Pierre Auger Observatory</h3>
+    <p>Data-acquisition electronics of the ASCII scintillator detector, installed at the Observatory in 2010.</p>
+  </div>
+  <div class="card">
+    <h3>Water Cherenkov neutron and gamma detection</h3>
+    <p>Readout electronics and integrated modules; two patent applications.</p>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="note">Selected list. Complete record, including conference proceedings, in
+  <a href="https://scholar.google.com/citations?user=H30KtegAAAAJ">Google Scholar</a> and
+  <a href="https://orcid.org/0000-0002-2370-4014">ORCID</a>.</p>
+
+  <h3>Preprints</h3>
+  <ul>
+    <li><strong>L. Arnaldi</strong>, D. Martin, S. Sussman <em>et al.</em>, “The QICK Box: A Modular RF Front-End System for Quantum Control and Readout”, 2026. <a href="https://arxiv.org/abs/2610.03609">arXiv:2610.03609</a></li>
+    <li>D. Martin, <strong>L. Arnaldi</strong>, K. Treptow <em>et al.</em>, “XCOM: Full Mesh Network Synchronization and Low-Latency Communication for QICK”, 2026. <a href="https://arxiv.org/abs/2603.18977">arXiv:2603.18977</a></li>
+  </ul>
+
+  <h3>Journal articles, first author</h3>
+  <ul>
+    <li><strong>L. H. Arnaldi</strong>, “Multi-Stage Multirate Filterbank for FPGA Resource Optimization”, <em>IEEE Embedded Systems Letters</em>, 2023. <a href="https://doi.org/10.1109/LES.2023.3337323">doi</a></li>
+    <li><strong>L. H. Arnaldi</strong>, D. Dellavale, “Oversampled filter bank channelizer for cryogenic detectors”, <em>Review of Scientific Instruments</em> 92, 023304, 2021.</li>
+    <li><strong>L. H. Arnaldi</strong>, “Study of the output signal and design of the polarization network of photomultiplier tubes”, <em>Revista Elektron</em> 3(2), 112–119, 2019.</li>
+  </ul>
+
+  <h3>Journal articles, co-author</h3>
+  <ul>
+    <li>P. Peille <em>et al.</em>, “The X-ray Integral Field Unit at the end of the Athena reformulation phase”, <em>Experimental Astronomy</em> 59, 18, 2025. <a href="https://doi.org/10.1007/s10686-025-09984-w">doi</a></li>
+    <li>A. Dias <em>et al.</em>, “PlomBOX: a low cost bioassay for the sensitive detection of lead in drinking water”, <em>Communications Engineering</em> 4, 2, 2025. <a href="https://doi.org/10.1038/s44172-024-00337-7">doi</a></li>
+    <li>L. Stefanazzi <em>et al.</em>, “The QICK (Quantum Instrumentation Control Kit): Readout and control for qubits and detectors”, <em>Review of Scientific Instruments</em> 93, 044709, 2022. <a href="https://doi.org/10.1063/5.0076249">doi</a></li>
+    <li>The QUBIC Collaboration, “QUBIC I–VIII” (series of eight papers), <em>Journal of Cosmology and Astroparticle Physics</em>, 2022.</li>
+    <li>G. D'Alessandro <em>et al.</em>, “QUBIC Experiment Toward the First Light”, <em>Journal of Low Temperature Physics</em> 209, 839–848, 2022.</li>
+    <li>N. Ávalos <em>et al.</em>, “Skipper CCDs for the search of a daily modulation of Dark Matter signal in the DMSQUARE experiment”, <em>Journal of Physics: Conference Series</em> 2156, 012074, 2021.</li>
+    <li>I. Sidelnik <em>et al.</em>, “Enhancing neutron detection capabilities of a water Cherenkov detector”, <em>Nucl. Instrum. Methods A</em> 955, 163172, 2020.</li>
+    <li>M. Piat <em>et al.</em>, “QUBIC: Using NbSi TESs with a Bolometric Interferometer to Characterize the Polarization of the CMB”, <em>Journal of Low Temperature Physics</em> 200, 363–373, 2020.</li>
+    <li>S. Marnieros <em>et al.</em>, “TES Bolometer Arrays for the QUBIC B-Mode CMB Experiment”, <em>Journal of Low Temperature Physics</em> 199, 955–961, 2020.</li>
+    <li>E. S. Battistelli <em>et al.</em>, “QUBIC: The Q &amp; U Bolometric Interferometer for Cosmology”, <em>Journal of Low Temperature Physics</em> 199, 482–490, 2020.</li>
+    <li>I. Sidelnik <em>et al.</em>, “Neutron detection capabilities of Water Cherenkov Detectors”, <em>Nucl. Instrum. Methods A</em> 952, 161962, 2019.</li>
+    <li>The LAGO Collaboration, “Calibration of a large water-Cherenkov detector at the Sierra Negra site of LAGO”, <em>Nucl. Instrum. Methods A</em> 861, 28–37, 2017.</li>
+    <li>M. Sofo Haro, <strong>L. H. Arnaldi</strong>, for the LAGO Collaboration, “The data acquisition system of the Latin American Giant Observatory (LAGO)”, <em>Nucl. Instrum. Methods A</em> 820, 34–39, 2016.</li>
+    <li>The CTA Consortium, “Introducing the CTA concept”, <em>Astroparticle Physics</em> 43, 3–18, 2013.</li>
+    <li>The CTA Consortium, “Design concepts for the Cherenkov Telescope Array CTA”, <em>Experimental Astronomy</em> 32, 193–316, 2011.</li>
+  </ul>
+
+  <h3>Patent applications (INPI Argentina)</h3>
+  <ul>
+    <li>“Compact integrated electronic module for radiation detectors”, Act No. 20140101902, 2014.</li>
+    <li>“Neutron detector and gamma radiation using a Cherenkov detector in water”, Act No. 20190100279, 2019.</li>
+  </ul>
+</section>
+
+<section id="thesis">
+  <h2>PhD thesis</h2>
+  <div class="card">
+    <h3>Advanced digital signal processing techniques with applications in multiplexed superconducting microresonators</h3>
+    <p>Instituto Balseiro, Universidad Nacional de Cuyo, Bariloche, Argentina. Defended on September 8, 2021,
+    with the grade <em>Sobresaliente</em> (outstanding).<br>
+    Advisor: Dr. Damián Dellavale-Clara. Co-advisor: Dr. José Lipovetzky.</p>
+    <p class="note">PDF in Spanish and English: coming soon.</p>
+  </div>
+</section>
+
+<section id="talks">
+  <h2>Invited talks and tutorials</h2>
+  <ul class="timeline">
+    <li><span class="when">Sep 2026</span><span>“The QICK and the AI”, 1st Workshop on AI for Quantum Control (AI4Q), IEEE Quantum Week, Toronto.</span></li>
+    <li><span class="when">Sep 2026</span><span>“Qubit Control with QICK”, 3-hour hands-on tutorial (lead presenter), IEEE Quantum Week, Toronto. <a href="https://openquantumhardware.github.io/QCE2026/">Website</a></span></li>
+    <li><span class="when">Apr 2026</span><span>Talk and live-demonstration workshop on QICK, Fort Lewis College, Durango, Colorado.</span></li>
+    <li><span class="when">Aug 2022</span><span>Course and workshops on fast electronics for particle detectors, BUAP and UNACH, Mexico.</span></li>
+    <li><span class="when">Jul 2022</span><span>“Electronic systems for particle detectors”, LA-CoNGA physics Seminar Series. <a href="https://www.youtube.com/watch?v=DmOfQWle1vc">Video (Spanish)</a></span></li>
+    <li><span class="when">Feb 2022</span><span>“Fast electronics for particle detectors”, XIII LAGO Workshop, Tucumán, Argentina.</span></li>
+    <li><span class="when">Jul 2018</span><span>“SiPM: a novel photon detector becoming a classic”, School on Dark Matter and Neutrino Detection, ICTP-SAIFR, São Paulo.</span></li>
+    <li><span class="when">Feb 2017</span><span>“Fast electronics for particle detectors”, First Chilean School of Cosmic Rays.</span></li>
+    <li><span class="when">Jun 2016</span><span>LAGO hands-on workshop on water Cherenkov detectors, Guatemala City.</span></li>
+    <li><span class="when">Apr 2016</span><span>“Data acquisition system with RedPitaya”, Quito, Ecuador.</span></li>
+    <li><span class="when">May 2013</span><span>Introductory course on programmable logic and VHDL, Universidad Industrial de Santander, Colombia.</span></li>
+  </ul>
+</section>
+
+<section id="career">
+  <h2>Career</h2>
+  <h3>Research positions</h3>
+  <ul class="timeline">
+    <li><span class="when">2025–present</span><span>Principal Engineer, Fermilab, USA.</span></li>
+    <li><span class="when">2023–2025</span><span>Postdoctoral Researcher, Laboratoire Astroparticule et Cosmologie, CNRS / Université Paris Cité, France.</span></li>
+    <li><span class="when">2014–2023</span><span>R&amp;D Engineer, Particle and Radiation Detection Laboratory, CNEA, Bariloche, Argentina.</span></li>
+    <li><span class="when">2023</span><span>Visiting Researcher, CIEMAT, Madrid, Spain.</span></li>
+    <li><span class="when">2017, 2019</span><span>Visiting Researcher, Fermilab (doctoral research on MKID readout).</span></li>
+    <li><span class="when">2010–2014</span><span>Advanced training fellowship, CNEA and Pierre Auger Observatory.</span></li>
+  </ul>
+
+  <h3>Education</h3>
+  <ul class="timeline">
+    <li><span class="when">2014–2021</span><span>PhD in Engineering Sciences, Instituto Balseiro, Universidad Nacional de Cuyo.</span></li>
+    <li><span class="when">2001–2009</span><span>Electronics Engineer, Universidad Nacional del Nordeste.</span></li>
+  </ul>
+
+  <h3>Teaching</h3>
+  <ul class="timeline">
+    <li><span class="when">2024</span><span>Lecturer, Electronics, Master 2, Université Paris Cité.</span></li>
+    <li><span class="when">2013–2023</span><span>Instituto Balseiro, Telecommunications Engineering: Digital Circuits and laboratory courses.</span></li>
+  </ul>
+
+  <h3>Service</h3>
+  <ul>
+    <li>Reviewer for <em>Review of Scientific Instruments</em>, <em>IEEE Embedded Systems Letters</em> and <em>IEEE Transactions on Circuits and Systems II</em>.</li>
+    <li>Program Committee of the Argentine Conference on Embedded Systems (CASE).</li>
+  </ul>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <p>This is a personal page. It does not represent the views of Fermilab or of any other institution.<br>
+  Last updated: December 2026.</p>
+</div></footer>
+
+</body>
+</html>

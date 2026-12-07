@@ -1,0 +1,70 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1d232b;
+  --muted: #5b6673;
+  --line: #e2e6ec;
+  --card: #f6f8fb;
+  --accent: #1f5fbf;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161c;
+    --fg: #e4e8ee;
+    --muted: #9aa5b3;
+    --line: #2a313c;
+    --card: #1a2029;
+    --accent: #7fb0ff;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.wrap { max-width: 50rem; margin: 0 auto; padding: 0 1.25rem; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+nav { border-bottom: 1px solid var(--line); font-size: 0.92rem; }
+nav .wrap { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; padding-top: 0.7rem; padding-bottom: 0.7rem; }
+nav .lang { margin-left: auto; font-weight: 600; }
+
+header .wrap { display: flex; gap: 1.75rem; align-items: center; padding-top: 2.5rem; padding-bottom: 1rem; }
+header img { width: 9.5rem; height: 9.5rem; border-radius: 50%; object-fit: cover; flex: none; }
+h1 { margin: 0 0 0.25rem; font-size: 2rem; line-height: 1.2; }
+.role { margin: 0; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; margin: 0.8rem 0 0; padding: 0; list-style: none; }
+
+section { padding-top: 1rem; }
+h2 { margin: 1.5rem 0 0.8rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--line); font-size: 1.35rem; }
+h3 { margin: 1.4rem 0 0.5rem; font-size: 1.05rem; }
+
+ul { padding-left: 1.2rem; }
+li { margin-bottom: 0.45rem; }
+
+.note { color: var(--muted); font-size: 0.92rem; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 0.7rem; padding: 1rem 1.2rem; margin: 0.8rem 0; }
+.card h3 { margin-top: 0; }
+.card p:last-child { margin-bottom: 0; }
+
+.timeline { list-style: none; padding: 0; }
+.timeline li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; }
+.when { color: var(--muted); font-size: 0.92rem; }
+
+footer { border-top: 1px solid var(--line); margin-top: 2.5rem; color: var(--muted); font-size: 0.88rem; }
+
+@media (max-width: 34rem) {
+  header .wrap { flex-direction: column; text-align: center; }
+  .links { justify-content: center; }
+  .timeline li { grid-template-columns: 1fr; gap: 0; }
+}
